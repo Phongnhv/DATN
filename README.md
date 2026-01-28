@@ -51,8 +51,3 @@ Các bước thực hiện:
 - Để hiểu rõ chi tiết kiến trúc mô hình và phương pháp đề xuất, vui lòng tham khảo bài báo đính kèm.
 
 ---
-
-## 📬 Liên hệ
-Mọi thắc mắc liên quan đến đồ án hoặc mã nguồn, vui lòng liên hệ tác giả đồ án.
-
----
