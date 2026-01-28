@@ -1,0 +1,10 @@
+# datasets
+datasets/
+
+# checkpoints
+*.pt
+*.ckpt
+*.pth
+
+# logs
+logs/
