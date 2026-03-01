@@ -8,3 +8,6 @@ datasets/
 
 # logs
 logs/
+
+*.rar
+*.pptx
